@@ -248,26 +248,6 @@ select{
 select:focus{
     outline: none;
 }
-#pesquisa{
-    display: flex;
-    width: 400px;
-    height: 35px;
-    color: #9e05c4;
-    font-size: 16pt;
-    border: none;
-    border-bottom: solid 1px white;
-    margin-left: 20px;
-    margin-top: 10px;
-    background: linear-gradient(to top, #23142e, #341649);
-}
-#pesquisa::placeholder{
-    color: #9e05c4;
-    font-size: 10pt;
-    opacity: 80%;
-}
-#pesquisa:focus-visible{
-    outline: none;
-}
 h1{
     color: white;
     text-align: center;
